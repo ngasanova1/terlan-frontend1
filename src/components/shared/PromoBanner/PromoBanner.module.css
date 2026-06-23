@@ -1,0 +1,43 @@
+.banner {
+  border-radius: 12px;
+  background-image: linear-gradient(to right top, #339933, #0b710b);
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  padding: 32px 32px 0 32px;
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 64px;
+  line-height: 64px;
+  font-weight: 700;
+}
+
+.content {
+  display: flex;
+  gap: 32px;
+}
+
+.img {
+  max-width: 748px;
+}
+
+.form {
+  padding: 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.btn {
+  margin-top: 16px;
+}

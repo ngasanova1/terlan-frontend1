@@ -1,0 +1,67 @@
+.homePage {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding-bottom: 80px;
+}
+
+.heroBanner {
+  background: url("/src/assets/images/hero.png") no-repeat center center;
+  background-size: cover;
+  height: 600px;
+  position: relative;
+  padding: 72px 40px;
+}
+
+.heroBanner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.6) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  color: #fff;
+}
+
+.heroTitle {
+  font-size: 96px;
+  font-weight: 800;
+  margin-bottom: 48px;
+  line-height: 1.1;
+}
+
+.heroBanner .heroButton {
+  font-size: 20px;
+  padding: 16px 56px;
+}
+
+.categoriesTitle {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .categoriesGrid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.loadingText {
+  padding: 2rem 0;
+  color: #6b7280;
+}

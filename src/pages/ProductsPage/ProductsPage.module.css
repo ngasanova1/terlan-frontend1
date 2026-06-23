@@ -1,0 +1,17 @@
+.productsPage {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding-bottom: 80px;
+  padding-top: 125px;
+}
+
+.filter {
+  margin-bottom: 40px;
+}
+
+.filterItem {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}

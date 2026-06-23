@@ -1,0 +1,46 @@
+/* Базовый скелетон с анимацией пульсации */
+.skeleton {
+  display: block;
+  background-color: #e2e8f0; /* Светло-серый цвет */
+  border-radius: 0.375rem; /* Скругление по умолчанию */
+  width: 100%;
+  height: 100%;
+  animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Анимация переливания */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* ---- Модификаторы (пропсы) ---- */
+
+/* Текст (строчка текста) */
+.text {
+  height: 1rem;
+  border-radius: 0.25rem;
+}
+
+/* Круглая форма (для аватарок/логотипов) */
+.circle {
+  border-radius: 50%;
+}
+
+/* Прямоугольник для картинок (можно задать конкретную высоту через стили) */
+.rect {
+  border-radius: 0.375rem;
+}
+
+/* Обертка для группы скелетонов */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
